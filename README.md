@@ -35,9 +35,11 @@ Screenshots are from the Traditional Chinese interface; English is selected auto
 
 ## Download
 
-Downloads are listed on the official site: <https://keelungit.com/diskcheck-tw/>, and in [GitHub Releases](../../releases).
+Install from the Microsoft Store first: this edition is signed by Microsoft and receives automatic updates.
 
-Both packages are self-contained, so no separate .NET installation is required:
+[![Get it from Microsoft](https://get.microsoft.com/images/en-us%20dark.svg)](https://apps.microsoft.com/detail/9mwcnh334443)
+
+The zip packages in [GitHub Releases](../../releases) remain available as an alternative and are also listed on the [official site](https://keelungit.com/diskcheck-tw/). Both packages are self-contained, so no separate .NET installation is required:
 
 - **Installer** — `setup.exe`, shipped inside a zip; adds scheduled checks.
 - **Portable** — a zip you can unpack and run.
