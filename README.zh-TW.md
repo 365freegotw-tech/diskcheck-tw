@@ -1,5 +1,7 @@
 # DiskCheck TW
 
+官方網站：[keelungit.com/diskcheck-tw](https://keelungit.com/diskcheck-tw/)（使用說明、下載、常見問題）
+
 一款免費、開放原始碼的 Windows 工具，可讀取硬碟的 SMART 資料並執行唯讀的表面掃描，讓你在硬碟故障之前就先判斷它是否健康。
 
 [English](README.md) | 繁體中文

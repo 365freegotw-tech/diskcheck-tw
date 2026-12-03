@@ -1,5 +1,7 @@
 # DiskCheck TW
 
+Official website: [keelungit.com/diskcheck-tw](https://keelungit.com/diskcheck-tw/) (guide, download, FAQ)
+
 A free, open-source Windows tool that reads drive SMART data and runs read-only surface scans, so you can tell whether a disk is healthy before it fails.
 
 English | [繁體中文](README.zh-TW.md)
