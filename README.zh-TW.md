@@ -1,6 +1,6 @@
 # DiskCheck TW
 
-官方網站：[keelungit.com/diskcheck-tw](https://keelungit.com/diskcheck-tw/)（使用說明、下載、常見問題）
+官方網站：[keelungit.tw/diskcheck-tw](https://keelungit.tw/diskcheck-tw/)（使用說明、下載、常見問題）
 
 一款免費、開放原始碼的 Windows 工具，可讀取硬碟的 SMART 資料並執行唯讀的表面掃描，讓你在硬碟故障之前就先判斷它是否健康。
 
@@ -41,7 +41,7 @@
 
 [![從 Microsoft 取得](https://get.microsoft.com/images/zh-tw%20dark.svg)](https://apps.microsoft.com/detail/9mwcnh334443)
 
-[GitHub Releases](../../releases) 的 zip 保留作為替代方式，[官方網站](https://keelungit.com/diskcheck-tw/)也有列出下載連結。兩種 zip 都已內含 .NET 執行環境，不需要另外安裝 .NET：
+[GitHub Releases](../../releases) 的 zip 保留作為替代方式，[官方網站](https://keelungit.tw/diskcheck-tw/)也有列出下載連結。兩種 zip 都已內含 .NET 執行環境，不需要另外安裝 .NET：
 
 - **安裝版** — `setup.exe`，包在 zip 裡；支援排程檢測。
 - **免安裝版** — 解壓縮即可執行的 zip。

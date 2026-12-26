@@ -1,6 +1,6 @@
 # DiskCheck TW
 
-Official website: [keelungit.com/diskcheck-tw](https://keelungit.com/diskcheck-tw/) (guide, download, FAQ)
+Official website: [keelungit.tw/diskcheck-tw](https://keelungit.tw/diskcheck-tw/) (guide, download, FAQ)
 
 A free, open-source Windows tool that reads drive SMART data and runs read-only surface scans, so you can tell whether a disk is healthy before it fails.
 
@@ -41,7 +41,7 @@ Install from the Microsoft Store first: this edition is signed by Microsoft and 
 
 [![Get it from Microsoft](https://get.microsoft.com/images/en-us%20dark.svg)](https://apps.microsoft.com/detail/9mwcnh334443)
 
-The zip packages in [GitHub Releases](../../releases) remain available as an alternative and are also listed on the [official site](https://keelungit.com/diskcheck-tw/). Both packages are self-contained, so no separate .NET installation is required:
+The zip packages in [GitHub Releases](../../releases) remain available as an alternative and are also listed on the [official site](https://keelungit.tw/diskcheck-tw/). Both packages are self-contained, so no separate .NET installation is required:
 
 - **Installer** — `setup.exe`, shipped inside a zip; adds scheduled checks.
 - **Portable** — a zip you can unpack and run.
